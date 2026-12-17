@@ -2639,5 +2639,6 @@
   "sidebar.tabNames": "Tab-Namen",
   "sidebar.tabNamesNone": "Alle ausblenden",
   "sidebar.tabNamesActive": "Nur aktiver Tab",
-  "sidebar.tabNamesAll": "Alle anzeigen"
+  "sidebar.tabNamesAll": "Alle anzeigen",
+  "tools.translateRateLimited": "Übersetzungslimit erreicht (anonymes Bing-IP-Kontingent). Bitte später erneut versuchen oder ein KI-Modell in den Einstellungen konfigurieren."
 }

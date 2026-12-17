@@ -2687,5 +2687,6 @@
   "sidebar.tabNames": "Tab names",
   "sidebar.tabNamesNone": "Hide all",
   "sidebar.tabNamesActive": "Active tab only",
-  "sidebar.tabNamesAll": "Show all"
+  "sidebar.tabNamesAll": "Show all",
+  "tools.translateRateLimited": "Translation rate limit reached (Bing anonymous IP quota). Please try again later, or configure an AI model in Settings as an alternative."
 }

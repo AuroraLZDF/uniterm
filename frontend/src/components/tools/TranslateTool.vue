@@ -79,7 +79,8 @@ watch([input, direction], ([value]) => {
       if (id !== seq) return
       result.value = ''
       detected.value = ''
-      error.value = e instanceof Error ? e.message : String(e)
+      const msg = e instanceof Error ? e.message : String(e)
+      error.value = msg.includes('rate limited') ? t('tools.translateRateLimited') : msg
     } finally {
       if (id === seq) loading.value = false
     }

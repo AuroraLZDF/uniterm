@@ -310,6 +310,11 @@ func bingTranslateOnce(text, from, to string, refresh bool) ([]byte, error) {
 	if err != nil {
 		return nil, fmt.Errorf("bing translate read failed: %w", err)
 	}
+	if resp.StatusCode == http.StatusForbidden {
+		// Bing rate-limits by IP (anonymous quota); the empty-body 403 means
+		// "you have exceeded the allowed number of translations".
+		return nil, fmt.Errorf("bing translate rate limited: HTTP 403 (anonymous IP quota exceeded, please try again later)")
+	}
 	if resp.StatusCode != http.StatusOK {
 		return nil, fmt.Errorf("bing translate failed: HTTP %d: %s", resp.StatusCode, truncateForError(body))
 	}

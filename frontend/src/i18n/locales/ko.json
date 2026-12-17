@@ -2639,5 +2639,6 @@
   "sidebar.tabNames": "탭 이름",
   "sidebar.tabNamesNone": "모두 숨기기",
   "sidebar.tabNamesActive": "활성 탭만",
-  "sidebar.tabNamesAll": "모두 표시"
+  "sidebar.tabNamesAll": "모두 표시",
+  "tools.translateRateLimited": "번역 횟수 제한에 도달했습니다(Bing 익명 IP 할당량). 잠시 후 다시 시도하거나 설정에서 AI 모델을 구성하세요."
 }

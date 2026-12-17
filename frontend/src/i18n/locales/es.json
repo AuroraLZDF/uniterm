@@ -2639,5 +2639,6 @@
   "sidebar.tabNames": "Nombres de pestañas",
   "sidebar.tabNamesNone": "Ocultar todas",
   "sidebar.tabNamesActive": "Solo la pestaña activa",
-  "sidebar.tabNamesAll": "Mostrar todas"
+  "sidebar.tabNamesAll": "Mostrar todas",
+  "tools.translateRateLimited": "Límite de traducción alcanzado (cuota IP anónima de Bing). Inténtelo más tarde o configure un modelo de IA en Ajustes."
 }

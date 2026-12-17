@@ -2639,5 +2639,6 @@
   "sidebar.tabNames": "Noms d'onglets",
   "sidebar.tabNamesNone": "Tout masquer",
   "sidebar.tabNamesActive": "Onglet actif uniquement",
-  "sidebar.tabNamesAll": "Tout afficher"
+  "sidebar.tabNamesAll": "Tout afficher",
+  "tools.translateRateLimited": "Limite de traduction atteinte (quota IP anonyme de Bing). Réessayez plus tard ou configurez un modèle d'IA dans les paramètres."
 }

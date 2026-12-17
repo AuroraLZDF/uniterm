@@ -2635,5 +2635,6 @@
   "sidebar.tabNames": "Nomes das abas",
   "sidebar.tabNamesNone": "Ocultar todas",
   "sidebar.tabNamesActive": "Apenas a aba ativa",
-  "sidebar.tabNamesAll": "Mostrar todas"
+  "sidebar.tabNamesAll": "Mostrar todas",
+  "tools.translateRateLimited": "Limite de tradução atingido (cota de IP anônima do Bing). Tente novamente mais tarde ou configure um modelo de IA nas configurações."
 }

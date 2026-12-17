@@ -2639,5 +2639,6 @@
   "sidebar.tabNames": "タブ名",
   "sidebar.tabNamesNone": "すべて非表示",
   "sidebar.tabNamesActive": "アクティブタブのみ",
-  "sidebar.tabNamesAll": "すべて表示"
+  "sidebar.tabNamesAll": "すべて表示",
+  "tools.translateRateLimited": "翻訳回数が制限に達しました（Bingの匿名IP枠）。しばらくしてから再試行するか、設定でAIモデルを設定してください。"
 }

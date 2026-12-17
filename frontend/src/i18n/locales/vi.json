@@ -2635,5 +2635,6 @@
   "sidebar.tabNames": "Tên tab",
   "sidebar.tabNamesNone": "Ẩn tất cả",
   "sidebar.tabNamesActive": "Chỉ tab hoạt động",
-  "sidebar.tabNamesAll": "Hiển thị tất cả"
+  "sidebar.tabNamesAll": "Hiển thị tất cả",
+  "tools.translateRateLimited": "Đã đạt giới hạn dịch (hạn mức IP ẩn danh của Bing). Vui lòng thử lại sau hoặc cấu hình mô hình AI trong Cài đặt."
 }

@@ -2660,5 +2660,6 @@
   "sidebar.tabNames": "標籤名稱",
   "sidebar.tabNamesNone": "全部隱藏",
   "sidebar.tabNamesActive": "目前標籤顯示",
-  "sidebar.tabNamesAll": "全部顯示"
+  "sidebar.tabNamesAll": "全部顯示",
+  "tools.translateRateLimited": "翻譯頻率超限（必應匿名 IP 額度用盡），請稍後再試；或在設定中配置 AI 模型作為替代。"
 }
